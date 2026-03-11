@@ -62,6 +62,12 @@ npm run dev
    - ✅ **Persistencia Local**: Los mensajes y el nombre de usuario se mantienen tras recargar la página mediante `localStorage`.
    - ✅ **Avatar Dinámico**: Generación automática de avatares únicos basados en el nombre de usuario utilizando la API de DiceBear.
 
+## 📝 Notas de Uso
+
+- **Persistencia:** El sistema utiliza `localStorage` para almacenar las llaves `chat-user` (nombre de usuario) y `chat-messages` (historial de mensajes). Esto permite que la sesión no se pierda al recargar el navegador.
+- **Prueba Multi-Framework:** Para validar el tiempo real, se recomienda abrir la aplicación de **React** y la de **Vue** en ventanas paralelas. Cualquier mensaje enviado desde una se reflejará instantáneamente en la otra con su respectivo avatar dinámico.
+- **Avatares:** Los avatares se generan mediante un "seed" basado en el nombre de usuario; al editar el nombre, el avatar se actualiza automáticamente para reflejar la nueva identidad.
+
 ## Autor
 
 - Nombre: José Clavijo
